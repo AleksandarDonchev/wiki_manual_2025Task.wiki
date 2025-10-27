@@ -4,7 +4,7 @@
 1. [Table](#table)<br>
 2. [Importing](#importing)<br>
 3. [Connection](#connection)<br>
-4. [Bold, Italic and Underline](#bold_italic_and_underline)
+4. [Bold, Italic and Underline](#bold--italic_and_underline)
 
 ## Table
 | **Column1** | **Column2** | **Column3** |
