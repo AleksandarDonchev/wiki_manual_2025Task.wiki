@@ -1,5 +1,14 @@
 # Title
 
+# Table of contents
+1. [Table](#table)
+
+2. [Importing image and file](#importing_imgage_and_file)
+
+3. [Creating connection to ABV](#creating_connection_to_ABV)
+
+4. [Bold, Italic and Underline](#bold_italic_and_underline)
+
 ## Table
 | **Column1** | **Column2** | **Column3** |
 --- | --- | ---
@@ -15,3 +24,12 @@
 
 ## Creating connection to ABV
 [ABV.bg](https://www.abv.bg/)
+
+## Bold , italic and underline
+Bold - **This text is bold**
+
+Italic - *This text is italic*
+
+Underline - <ins>This text is underlined</ins>
+
+All - <ins>***This text is combination of everything***</ins>
