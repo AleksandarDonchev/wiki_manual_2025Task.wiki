@@ -2,10 +2,8 @@
 
 # Table of contents
 1. [Table](#table)<br>
-2. [Importing](#importing)
-
-3. [Creating connection to ABV](#creating_connection_to_ABV)
-
+2. [Importing](#importing)<br>
+3. [Connection](#connection)<br>
 4. [Bold, Italic and Underline](#bold_italic_and_underline)
 
 ## Table
@@ -21,7 +19,7 @@
 
 [text.txt](https://github.com/AleksandarDonchev/wiki_manual_2025/blob/main/text.txt)
 
-## Creating connection to ABV
+## Connection
 [ABV.bg](https://www.abv.bg/)
 
 ## Bold , italic and underline
