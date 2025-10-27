@@ -2,7 +2,7 @@
 
 # Table of contents
 1. [Table](#table)<br>
-2. [Importing image and file](#importing_image_and_file)
+2. [Importing](#importing)
 
 3. [Creating connection to ABV](#creating_connection_to_ABV)
 
@@ -16,7 +16,7 @@
 | o | x ||
 | x | o | o |
 
-## Importing image and file
+## Importing
 ![image](https://github.com/AleksandarDonchev/wiki_manual_2025/blob/main/picture.jpg)
 
 [text.txt](https://github.com/AleksandarDonchev/wiki_manual_2025/blob/main/text.txt)
