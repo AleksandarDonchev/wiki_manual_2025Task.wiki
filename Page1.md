@@ -35,6 +35,8 @@ All - <ins>***This text is combination of everything***</ins>
 ## YouTube connection
 <div>
 <a href-"https://www.youtube.com/watch?v=qun_3G09IcA&list=RDqun_3G09IcA&start_radio=1">
-<img src="https://i.ytimg.com/vi/4ArvOejkRrE/oardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&amp;rs=AOn4CLCOOBB0Luy8yGHxonjg5aTDQw4DlQ">
+<img src="https://i.ytimg.com/vi/qun_3G09IcA/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AH-BIAC6AKKAgwIABABGGUgVyhAMA8=&amp;rs=AOn4CLBPkgE51pN7VipUR5iX5zNWR182NQ">
 </a>
 </div>
+
+ 
