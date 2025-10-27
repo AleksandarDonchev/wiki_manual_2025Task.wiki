@@ -3,7 +3,7 @@
 # Table of contents
 1. [Table](#table)
 
-2. [Importing image and file](#importing_imgage_and_file)
+2. [Importing image and file](#importing_image_and_file)
 
 3. [Creating connection to ABV](#creating_connection_to_ABV)
 
